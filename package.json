@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "@wangeditor/editor-for-vue": "^5.1.12",
+    "element-plus": "^2.9.11",
+    "jsonwebtoken": "^9.0.2",
+    "vue": "^3.5.16"
+  },
+  "devDependencies": {
+    "babel-loader": "^10.0.0",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.3",
+    "less": "^4.3.0",
+    "less-loader": "^12.3.0",
+    "mini-css-extract-plugin": "^2.9.2",
+    "sass": "^1.89.1",
+    "sass-loader": "^16.0.5",
+    "style-loader": "^4.0.0",
+    "vue-loader": "^17.4.2",
+    "vue-template-compiler": "^2.7.16",
+    "webpack": "^5.99.9",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "scripts": {
+    "dev": "webpack serve --mode development --open",
+    "build": "webpack serve --mode production --open"
+  }
+}

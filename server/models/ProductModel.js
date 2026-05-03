@@ -1,0 +1,20 @@
+const mongoose = require("mongoose")
+//2.mangoose来创建模型，要引入Schema
+const Schema = mongoose.Schema
+//3.创建UserType(表的字段)
+const ProductType = {
+    author: String,
+    title: String,
+    introduction: String,
+    detail: String,
+    //头像
+    cover: String,
+    editTime: Date,//编辑时间
+}
+//1.创建models下的user模型，对应的是users集合
+// mongoose.model("user")
+//4.对创建的user模型进行初始化，将创建的字段放里
+const ProductModel = mongoose.model("product", new Schema(ProductType))
+
+//导出创建的模型
+module.exports = ProductModel
